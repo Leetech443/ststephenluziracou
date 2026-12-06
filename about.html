@@ -5,7 +5,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Who We Are | St. Stephen's Luzira C.O.U</title>
-    <meta name="description" content="Learn about St. Stephen's Luzira C.O.U (Church of Uganda): who we are, what to expect, what we believe, and the clergy who serve our church in Luzira, Kampala.">
+    <meta name="description"
+        content="Learn about St. Stephen's Luzira C.O.U (Church of Uganda): who we are, what to expect, what we believe, and the clergy who serve our church in Luzira, Kampala.">
     <meta name="theme-color" content="#0e1020">
 
     <!-- Canonical -->
@@ -15,7 +16,8 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="St. Stephen's Luzira C.O.U">
     <meta property="og:title" content="Who We Are. St. Stephen's Luzira C.O.U">
-    <meta property="og:description" content="Learn about St. Stephen's Luzira C.O.U: our story, mission, vision, and the clergy who serve our church in Luzira, Kampala.">
+    <meta property="og:description"
+        content="Learn about St. Stephen's Luzira C.O.U: our story, mission, vision, and the clergy who serve our church in Luzira, Kampala.">
     <meta property="og:url" content="https://ststephensluziracou.org/about.html">
     <meta property="og:image" content="https://ststephensluziracou.org/assets/og/{{OG_IMAGE}}">
     <meta property="og:image:width" content="1200">
@@ -25,7 +27,8 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Who We Are. St. Stephen's Luzira C.O.U">
-    <meta name="twitter:description" content="Learn about St. Stephen's Luzira C.O.U: our story, mission, vision, and the clergy who serve our church in Luzira, Kampala.">
+    <meta name="twitter:description"
+        content="Learn about St. Stephen's Luzira C.O.U: our story, mission, vision, and the clergy who serve our church in Luzira, Kampala.">
     <meta name="twitter:image" content="https://ststephensluziracou.org/assets/og/{{OG_IMAGE}}">
 
     <!-- Robots -->
@@ -38,7 +41,8 @@
     <link rel="icon" href="assets/favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/about.css">
 </head>
@@ -114,7 +118,8 @@
                 <div class="rv">
                     <div class="eyebrow">MISSION &amp; VISION</div>
                     <h2>What drives us</h2>
-                    <p class="lead">Our Church is driven by the primary mission and vision to make disciples and transform lives.</p>
+                    <p class="lead">Our Church is driven by the primary mission and vision to make disciples and
+                        transform lives.</p>
                 </div>
                 <div class="cards rv">
                     <div class="tile">
@@ -132,12 +137,13 @@
                 </div>
             </div>
         </section>
-        
+
         <section class="lt clergy" id="clergy">
             <div class="wrap">
                 <div class="rv" style="margin-bottom: 34px; text-align: center;">
                     <h2>Meet our Clergy</h2>
-                    <p>St. Stephen's Luzira is blessed with three Clergy members. Meet the clergy who lead and serve our church community.</p>
+                    <p>St. Stephen's Luzira is blessed with three Clergy members. Meet the clergy who lead and serve our
+                        church community.</p>
                 </div>
                 <div class="cards rv">
                     <!-- Clergy Card 1 -->
@@ -146,7 +152,8 @@
                         <div class="in">
                             <h3>Ven. Canon. Geofrey Wilson Kakooza</h3>
                             <div class="role">VICAR</div>
-                            <p>The Vicar is the spiritual leader of the church, responsible for preaching, teaching, and pastoral care.</p>
+                            <p>The Vicar is the spiritual leader of the church, responsible for preaching, teaching, and
+                                pastoral care.</p>
                             <a class="more" href="clergy.html?id=vicar">Read more →</a>
                         </div>
                     </div>
@@ -216,10 +223,23 @@
 
     <div id="pan">
         <h3>Plan your first visit</h3>
-        <form data-ok="Thank you! We will look out for you.">
-            <input name="n" placeholder="Your name" aria-label="Your name" required>
-            <input name="p" placeholder="Phone or email" aria-label="Phone or email" required>
-            <input name="d" type="date" aria-label="Visit date">
+        <form data-submit="web3forms" data-ok="Thank you! We will look out for you."
+            data-error="Sorry, we could not send your visit request. Please try again, or call the office directly.">
+
+            <input type="hidden" name="access_key" value="[WEB3FORMS_ACCESS_KEY]">
+            <input type="hidden" name="subject" value="New first-visit request — ststephensluziracou.org">
+            <input type="hidden" name="from_name" value="St. Stephen's Luzira Website">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+            <input name="name" placeholder="Your name" aria-label="Your name" required>
+            <input name="contact" placeholder="Phone or email" aria-label="Phone or email" required>
+            <input name="visit_date" type="date" aria-label="Visit date">
+
+            <label style="display:flex; gap:0.5rem; align-items:flex-start; font-size:0.85rem; margin:0.5rem 0;">
+                <input type="checkbox" name="consent" required>
+                <span>I have read the <a href="privacy.html">Privacy Policy</a>.</span>
+            </label>
+
             <button class="btn" type="submit">Send</button>
         </form>
     </div>

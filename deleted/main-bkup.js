@@ -24,7 +24,7 @@ bub.onclick = function () { var o = pan.classList.toggle('open'); bub.setAttribu
 $$('form[data-ok]').forEach(function (f) { f.onsubmit = function (e) { e.preventDefault(); f.innerHTML = '<strong>' + f.dataset.ok + '</strong>' } });
 
 // Search: opens an overlay and searches your site on Google. Change SITE to your real domain.
-var SITE = 'yourchurch.org', sr = $('#sr'), sq = $('#sq');
+var SITE = 'ststephensluziracou.org', sr = $('#sr'), sq = $('#sq');
 $('#sb').onclick = function () { sr.hidden = false; sq.focus() };
 $('#sx').onclick = function () { sr.hidden = true };
 document.addEventListener('keydown', function (e) { if (e.key === 'Escape') sr.hidden = true });

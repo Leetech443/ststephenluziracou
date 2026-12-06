@@ -5,7 +5,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>St. Stephen's Luzira C.O.U | Church of Uganda, Luzira, Kampala</title>
-    <meta name="description" content="St. Stephen's Luzira C.O.U (Church of Uganda), Luzira, Kampala. Join us every Sunday at 6:30AM, 8:30AM, 10:30AM in person and online.">
+    <meta name="description"
+        content="St. Stephen's Luzira C.O.U (Church of Uganda), Luzira, Kampala. Join us every Sunday at 6:30AM, 8:30AM, 10:30AM in person and online.">
 
     <meta name="theme-color" content="#0e1020">
     <meta property="og:title" content="St. Stephen's Luzira C.O.U">
@@ -21,7 +22,8 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="St. Stephen's Luzira C.O.U">
     <meta property="og:title" content="St. Stephen's Luzira C.O.U — Church of Uganda, Kampala">
-    <meta property="og:description" content="Join us every Sunday at 6:30AM, 8:30AM, and 10:30AM in Luzira, Kampala. An Anglican parish of the Church of Uganda.">
+    <meta property="og:description"
+        content="Join us every Sunday at 6:30AM, 8:30AM, and 10:30AM in Luzira, Kampala. An Anglican parish of the Church of Uganda.">
     <meta property="og:url" content="https://ststephensluziracou.org/">
     <meta property="og:image" content="https://ststephensluziracou.org/assets/og/about.jpg">
     <meta property="og:image:width" content="1200">
@@ -31,7 +33,8 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="St. Stephen's Luzira C.O.U — Church of Uganda, Kampala">
-    <meta name="twitter:description" content="Join us every Sunday at 6:30AM, 8:30AM, and 10:30AM in Luzira, Kampala. An Anglican parish of the Church of Uganda.">
+    <meta name="twitter:description"
+        content="Join us every Sunday at 6:30AM, 8:30AM, and 10:30AM in Luzira, Kampala. An Anglican parish of the Church of Uganda.">
     <meta name="twitter:image" content="https://ststephensluziracou.org/assets/og/about.jpg">
 
     <!-- Robots -->
@@ -44,7 +47,8 @@
     <link rel="icon" href="assets/favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
     <link rel="stylesheet" href="css/style.css">
     <script type="application/ld+json">
         {
@@ -101,7 +105,8 @@
                     <!-- Removed inline --a and --b -->
                     <a class="box" href="services.html">
                         <h3>I’m New</h3>
-                        <p>We are glad you are here. Here is how to take your next step.</p><span>Find our serivces</span>
+                        <p>We are glad you are here. Here is how to take your next step.</p><span>Find our
+                            serivces</span>
                     </a>
                     <a class="box" href="contact.html">
                         <h3>Ask Me Anything</h3>
@@ -268,10 +273,23 @@
             you!</small></button>
     <div id="pan">
         <h3>Plan your first visit</h3>
-        <form data-ok="Thank you! We will look out for you.">
-            <input name="n" placeholder="Your name" aria-label="Your name" required>
-            <input name="p" placeholder="Phone or email" aria-label="Phone or email" required>
-            <input name="d" type="date" aria-label="Visit date">
+        <form data-submit="web3forms" data-ok="Thank you! We will look out for you."
+            data-error="Sorry, we could not send your visit request. Please try again, or call the office directly.">
+
+            <input type="hidden" name="access_key" value="[WEB3FORMS_ACCESS_KEY]">
+            <input type="hidden" name="subject" value="New first-visit request — ststephensluziracou.org">
+            <input type="hidden" name="from_name" value="St. Stephen's Luzira Website">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+            <input name="name" placeholder="Your name" aria-label="Your name" required>
+            <input name="contact" placeholder="Phone or email" aria-label="Phone or email" required>
+            <input name="visit_date" type="date" aria-label="Visit date">
+
+            <label style="display:flex; gap:0.5rem; align-items:flex-start; font-size:0.85rem; margin:0.5rem 0;">
+                <input type="checkbox" name="consent" required>
+                <span>I have read the <a href="privacy.html">Privacy Policy</a>.</span>
+            </label>
+
             <button class="btn" type="submit">Send</button>
         </form>
     </div>

@@ -138,7 +138,7 @@
   loopCarousel('minCar');
 
   // ---- Header-dependent bindings (run after layout.js injects the header) ----
-  var SITE = 'yourchurch.org';
+  var SITE = 'ststephensluziracou.org';
 
   function bindHeader() {
     hdrEl = $('.hdr');

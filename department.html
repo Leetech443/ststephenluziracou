@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -36,11 +37,13 @@
     <link rel="icon" href="assets/favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/about.css">
     <link rel="stylesheet" href="css/departments.css">
 </head>
+
 <body>
     <header class="hdr" id="site-header"></header>
 
@@ -69,13 +72,27 @@
 
     <footer id="site-footer"></footer>
 
-    <button id="bub" aria-expanded="false" aria-controls="pan">Plan Your First Visit<small>We can’t wait to meet you!</small></button>
+    <button id="bub" aria-expanded="false" aria-controls="pan">Plan Your First Visit<small>We can’t wait to meet
+            you!</small></button>
     <div id="pan">
         <h3>Plan your first visit</h3>
-        <form data-ok="Thank you! We will look out for you.">
-            <input name="n" placeholder="Your name" aria-label="Your name" required>
-            <input name="p" placeholder="Phone or email" aria-label="Phone or email" required>
-            <input name="d" type="date" aria-label="Visit date">
+        <form data-submit="web3forms" data-ok="Thank you! We will look out for you."
+            data-error="Sorry, we could not send your visit request. Please try again, or call the office directly.">
+
+            <input type="hidden" name="access_key" value="[WEB3FORMS_ACCESS_KEY]">
+            <input type="hidden" name="subject" value="New first-visit request — ststephensluziracou.org">
+            <input type="hidden" name="from_name" value="St. Stephen's Luzira Website">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+            <input name="name" placeholder="Your name" aria-label="Your name" required>
+            <input name="contact" placeholder="Phone or email" aria-label="Phone or email" required>
+            <input name="visit_date" type="date" aria-label="Visit date">
+
+            <label style="display:flex; gap:0.5rem; align-items:flex-start; font-size:0.85rem; margin:0.5rem 0;">
+                <input type="checkbox" name="consent" required>
+                <span>I have read the <a href="privacy.html">Privacy Policy</a>.</span>
+            </label>
+
             <button class="btn" type="submit">Send</button>
         </form>
     </div>
@@ -85,4 +102,5 @@
     <script src="js/main.js"></script>
     <script src="js/departments.js"></script>
 </body>
+
 </html>

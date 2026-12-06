@@ -21,4 +21,4 @@ jobs:
           rsync -avz --chmod=D755,F644 -e "ssh -p ${{ secrets.SSH_PORT }}" \
             --exclude '.git*' --exclude '.github' --exclude 'README.md' \
             --exclude 'wrangler.*' --exclude 'package*.json' --exclude 'node_modules' \
-            ./ ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:${{ secrets.DEPLOY_PATH }}git
+            ./ ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:${{ secrets.DEPLOY_PATH }}

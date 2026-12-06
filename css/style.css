@@ -1221,3 +1221,49 @@ footer a:hover {
         transition: none
     }
 }
+
+@media (max-width: 900px) {
+
+    /* 1. Force the parent list items to stack normally */
+    #nav ul li {
+        position: relative;
+        display: block;
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+
+    /* 2. Change dropdown from absolute to static so it pushes content down */
+    #nav .dd {
+        position: static !important;
+        display: none;
+        /* Hide by default */
+        width: 100%;
+        box-shadow: none;
+        background: rgba(255, 255, 255, 0.05);
+        /* Subtle background for sub-items */
+        padding: 0;
+        margin-top: 0;
+    }
+
+    /* 3. Show the dropdown when the JS adds the .is-open class */
+    #nav li.is-open .dd {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 0.5rem 0 0.5rem 1.5rem;
+        /* Indent sub-items */
+    }
+
+    /* 4. Add a subtle chevron indicator to the dropdown buttons */
+    #nav .nv::after {
+        content: ' ▼';
+        font-size: 0.7em;
+        margin-left: 0.5rem;
+        transition: transform 0.3s ease;
+        display: inline-block;
+    }
+
+    #nav li.is-open .nv::after {
+        transform: rotate(180deg);
+    }
+}

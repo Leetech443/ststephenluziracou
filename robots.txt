@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /clergy.html?
+Disallow: /committee-profile.html
+Disallow: /department.html?
+Disallow: /fellowship.html?
+Disallow: /blog.html
+Disallow: /blog-post.html
+
+Sitemap: https://ststephensluziracou.org/sitemap.xml

@@ -5,7 +5,8 @@
       "type": "links", "title": "Contact",
       "items": [
         { "label": "+256 000 000 000",       "url": "tel:+256000000000" },
-        { "label": "stStephen'sluziracou.leetech.workers.dev",  "url": "stStephen'sluziracou.leetech.workers.dev" }
+        { "label": "Contact Us", "url": "mailto:office@ststephensluziracou.org" },
+        { "label": "ststephensluziracou.org",  "url": "https://ststephensluziracou.org" }
       ]
     },
     {
